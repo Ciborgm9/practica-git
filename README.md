@@ -10,3 +10,5 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
 ## Autor
  
 **Manuel Martos** - He borrado el nombre de la escuela por nuestra seguridad
+
+Curso 2026/2027
