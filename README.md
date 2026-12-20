@@ -8,4 +8,4 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
  
 ## Autor
  
-**Nombre Apellido** - IES Oretania (Linares)
+**Manuel Martos** - He borrado el nombre de la escuela por nuestra seguridad
